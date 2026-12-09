@@ -25,9 +25,9 @@ __all__ = [
     "ScheduleBookingItem",
     "ScheduleHorseRow",
     "HorseCreate",
-    "HorseUpdate",
     "HorseResponse",
+    "HorseUpdate",
     "ServiceCreate",
-    "ServiceUpdate",
     "ServiceResponse",
+    "ServiceUpdate",
 ]
