@@ -7,6 +7,26 @@
 from pydantic import BaseModel, ConfigDict
 
 
+class HorseCreate(BaseModel):
+    """Данные для создания новой лошади."""
+
+    name: str
+    birth_year: int | None = None
+    owner_name: str | None = None
+    max_daily_minutes: int = 180
+    is_active: bool = True
+
+
+class HorseUpdate(BaseModel):
+    """Поля для частичного обновления лошади (все опциональны)."""
+
+    name: str | None = None
+    birth_year: int | None = None
+    owner_name: str | None = None
+    max_daily_minutes: int | None = None
+    is_active: bool | None = None
+
+
 class HorseResponse(BaseModel):
     """Ответ по лошади со всеми полями модели ``Horse``.
 
