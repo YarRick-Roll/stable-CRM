@@ -7,8 +7,13 @@ from app.schemas.booking import (
     BookingStatusUpdate,
     BookingUpdate,
 )
-from app.schemas.horse import HorseResponse
-from app.schemas.service import ServiceResponse
+from app.schemas.horse import HorseCreate, HorseResponse, HorseUpdate
+from app.schemas.schedule import (
+    DailyScheduleResponse,
+    ScheduleBookingItem,
+    ScheduleHorseRow,
+)
+from app.schemas.service import ServiceCreate, ServiceResponse, ServiceUpdate
 
 __all__ = [
     "BookingCreate",
@@ -16,6 +21,13 @@ __all__ = [
     "BookingStatusUpdate",
     "BookingResponse",
     "BookingStatus",
+    "DailyScheduleResponse",
+    "ScheduleBookingItem",
+    "ScheduleHorseRow",
+    "HorseCreate",
+    "HorseUpdate",
     "HorseResponse",
+    "ServiceCreate",
+    "ServiceUpdate",
     "ServiceResponse",
 ]
