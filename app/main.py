@@ -5,7 +5,7 @@
 
 from fastapi import FastAPI
 
-from app.routers import bookings, horses, services
+from app.routers import bookings, horses, schedule, services
 
 app = FastAPI(
     title="CRM-Третьяково",
@@ -22,4 +22,5 @@ async def healthcheck() -> dict[str, str]:
 
 app.include_router(bookings.router)
 app.include_router(horses.router)
+app.include_router(schedule.router)
 app.include_router(services.router)
