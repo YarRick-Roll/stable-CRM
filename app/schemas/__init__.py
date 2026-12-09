@@ -1,0 +1,21 @@
+"""Публичный набор Pydantic-схем приложения."""
+
+from app.schemas.booking import (
+    BookingCreate,
+    BookingResponse,
+    BookingStatus,
+    BookingStatusUpdate,
+    BookingUpdate,
+)
+from app.schemas.horse import HorseResponse
+from app.schemas.service import ServiceResponse
+
+__all__ = [
+    "BookingCreate",
+    "BookingUpdate",
+    "BookingStatusUpdate",
+    "BookingResponse",
+    "BookingStatus",
+    "HorseResponse",
+    "ServiceResponse",
+]
